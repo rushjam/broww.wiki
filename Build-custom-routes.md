@@ -1,0 +1,1 @@
+Build the custom routes for the user profile, sign in, and stocks profile. 
